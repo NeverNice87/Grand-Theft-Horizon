@@ -30,7 +30,7 @@
 
 ---
 
-Grand Theft Horizon brings a racing-game feel to GTA VI with a fully adjustable chase camera, finer steering control, manual transmission, two distinct HUD styles and persistent vehicle mileage.
+Grand Theft Horizon brings a racing game feel to GTA VI with a fully adjustable chase camera, finer steering control, manual transmission, two distinct HUD styles and persistent vehicle mileage.
 
 ## Chase Camera
 
@@ -142,11 +142,3 @@ Customize your driving experience directly through the in-game Grand Theft Horiz
 All changes take effect immediately without restarting the game.
 
 ---
-
-<p align="center">
-  <b>Grand Theft Horizon</b>
-</p>
-
-<p align="center">
-  <i>Your car. Your camera. Your driving experience.</i>
-</p>
