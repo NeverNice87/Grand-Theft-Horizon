@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/GTH-Chase-Cam-Slide-28-41-HQ.gif" width="640">
+  <img src="assets/GTH-Chase-Cam-Slide-28-41-Web.gif" width="640">
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ You can still freely look around using the right stick or mouse.
 An improved reverse camera with independently adjustable camera swing.
 
 <p align="center">
-  <img src="assets/GTH-Reverse-640.gif" width="640">
+  <img src="assets/GTH-Reverse-480.gif" width="640">
 </p>
 
 ---
