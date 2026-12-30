@@ -9,7 +9,9 @@
   Adjustable Chase Camera · Progressive Steering · Manual Transmission · Custom HUDs
 </p>
 
-![Chase Camera](https://i.imgur.com/vHAtrYg.gif?raw=true)
+<p align="center">
+  <img src="assets/GTH-Chase-Cam-Slide-28-41-HQ.gif" width="640">
+</p>
 
 <p align="center">
   <i>Keep the road in sight as the rear of your car slides out.</i>
