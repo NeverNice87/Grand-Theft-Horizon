@@ -49,7 +49,7 @@ Take control of how the camera follows your vehicle. Whether you're cruising thr
 | **10** | Original GTA VI camera |
 | **8** | Wide camera swing |
 | **6** | Moderate camera swing |
-| **3** | Tight camera tracking |
+| **3** | Tight camera swing |
 | **0** | Fully locked behind the vehicle |
 
 **Auto Return** controls how quickly the camera settles behind your vehicle. Disable it to manually adjust the return speed.
@@ -58,20 +58,13 @@ You can still freely look around using the right stick or mouse.
 
 ---
 
-## Reverse Camera
+### Improved Reverse Camera
 
-Adjust the reverse camera independently of the forward chase camera.
+An improved reverse camera with independently adjustable camera swing.
 
 <p align="center">
   <img src="assets/GTH-Reverse-640.gif" width="640">
 </p>
-
-With both swing settings below 10, short parking adjustments retain your current camera view without unnecessary camera rotations.
-
-The camera automatically turns around when:
-
-- Reversing for three seconds.
-- Exceeding 15 km/h (9.3 mph) while reversing.
 
 ---
 
@@ -79,9 +72,15 @@ The camera automatically turns around when:
 
 ### Progressive Steering
 
-Enjoy finer steering control with reduced sensitivity around the center of the analog stick.
+Adjust the steering sensitivity to suit your driving style.
 
-Make precise corrections at high speeds while retaining the ability to reach full steering lock in tight corners.
+Small analog stick movements produce gentler turns, making it easier to follow long bends and make precise corrections at high speeds. Steering response increases progressively as you push the stick farther.
+
+Full stick travel always provides 100% steering, regardless of the sensitivity setting.
+
+Lower settings provide finer control, while level 10 retains the original GTA VI steering response.
+
+Progressive steering can also be enabled for motorcycles.
 
 ### Manual Transmission
 
@@ -103,7 +102,7 @@ Choose between two distinct instrument layouts.
 
 ### Racing HUD
 
-A racing-inspired instrument cluster featuring two large dials, speed, current gear and real-time throttle, brake and steering inputs.
+A racing instrument featuring two large dials, speed, current gear and real-time throttle, brake and steering inputs.
 
 <!-- Racing HUD screenshot -->
 
@@ -112,14 +111,6 @@ A racing-inspired instrument cluster featuring two large dials, speed, current g
 A compact instrument layout positioned next to the minimap.
 
 <!-- Classic HUD screenshot -->
-
-Both HUD styles display:
-
-- Vehicle mileage
-- Engine health
-- Fuel level
-- Turn indicators
-- Headlight status
 
 ---
 
@@ -142,18 +133,11 @@ Mileage tracking begins with your first drive using Grand Theft Horizon. Changin
 
 ## In-Game Settings
 
-Customize your driving experience directly from your in-game phone.
+Customize your driving experience directly through the in-game Grand Theft Horizon phone app.
 
-<!-- Phone settings screenshot -->
-
-Open the **Grand Theft Horizon** app and use **LB / RB** to navigate between:
-
-- Camera
-- Steering
-- General
-- Controls
-
-Adjust your settings using the D-pad.
+<p align="center">
+  <img src="assets/preview.png" width="260">
+</p>
 
 All changes take effect immediately without restarting the game.
 
