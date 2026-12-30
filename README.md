@@ -41,13 +41,12 @@ Take control of how the camera follows your vehicle. Whether you're cruising thr
 </p>
 
 <p align="center">
-  <i>Camera swing comparison — Vanilla, 8, 6, 3 and 0.</i>
+  <i>Camera swing comparison.</i>
 </p>
 
 | Forward Swing | Camera Behavior |
 | :---: | :--- |
 | **10** | Original GTA VI camera |
-| **8** | Wide camera swing |
 | **6** | Moderate camera swing |
 | **3** | Tight camera swing |
 | **0** | Fully locked behind the vehicle |
