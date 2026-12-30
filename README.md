@@ -37,7 +37,7 @@ Grand Theft Horizon brings a racing-game feel to GTA VI with a fully adjustable 
 Take control of how the camera follows your vehicle. Whether you're cruising through the city, drifting around corners or racing at high speeds, adjust the camera to match your driving style.
 
 <p align="center">
-  <img src="https://i.imgur.com/uCh6CkY.gif" width="640">
+  <img src="assets/GTH-Chase-Cam-Donut-640.gif" width="640">
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ You can still freely look around using the right stick or mouse.
 Adjust the reverse camera independently of the forward chase camera.
 
 <p align="center">
-  <img src="https://i.imgur.com/crtnlYa.gif" width="640">
+  <img src="assets/GTH-Reverse-640.gif" width="640">
 </p>
 
 With both swing settings below 10, short parking adjustments retain your current camera view without unnecessary camera rotations.
