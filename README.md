@@ -9,6 +9,12 @@
   Adjustable Chase Camera · Progressive Steering · Manual Transmission · Custom HUDs · Odometer
 </p>
 
+<p align="center">
+  <a href="https://github.com/NeverNice87/Grand-Theft-Horizon/releases/latest">
+    <img src="https://img.shields.io/badge/Download-Latest%20Release-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Download latest release">
+  </a>
+</p>
+
 > [!IMPORTANT]
 > Grand Theft Horizon currently only supports the PengVIn Launcher.
 
@@ -24,12 +30,13 @@
 
 <p align="center">
   <a href="#chase-camera">Chase Camera</a> ·
-  <a href="#reverse-camera">Reverse Camera</a> ·
+  <a href="#improved-reverse-camera">Reverse Camera</a> ·
   <a href="#steering-and-transmission">Steering & Transmission</a> ·
   <a href="#hud-styles">HUDs</a> ·
   <a href="#persistent-odometer">Odometer</a> ·
   <a href="#in-game-settings">Settings</a> ·
-  <a href="#custom-controller-layout">Controls</a>
+  <a href="#custom-controller-layout">Controls</a> ·
+  <a href="#installation">Installation</a>
 </p>
 
 ---
@@ -188,3 +195,50 @@ The following controls remain available in both layouts:
 - **Share (Tap):** Switch between manual and automatic transmission.
 
 The Share button shortcut can also be disabled in the settings if it conflicts with other system functions.
+
+---
+
+## Installation
+
+### Requirements
+
+- GTA VI in single-player mode
+- PengVIn Launcher on Linux x86-64
+- Controller or keyboard
+
+### How to install
+
+1. Close GTA VI and download the mod ZIP from the [latest release](https://github.com/NeverNice87/Grand-Theft-Horizon/releases/latest). Skip the source code archives.
+2. In the PengVIn Launcher, select **Mods → Open folder**.
+3. Extract the `grand-theft-horizon` folder from the ZIP into the folder that opens.
+4. Check that `mod.toml` and `libgrand_theft_horizon.so` are directly inside `mods/grand-theft-horizon/`.
+5. Enable **Grand Theft Horizon** in the launcher and select **Play with mods**.
+
+> [!WARNING]
+> Disable other transmission, steering or handling mods before playing to avoid conflicting controls.
+
+### Keyboard setup
+
+In the game, go to **Pause → Settings → PengVIn → Mods → Grand Theft Horizon → Hotkeys** to change the default keys.
+
+| Action | Default key |
+| --- | --- |
+| Shift down | Comma (`,`) |
+| Shift up | Period (`.`) |
+| Switch between manual and automatic | F6 |
+
+Choose keys that the game does not already use.
+
+### Updating
+
+Close GTA VI and replace the existing `grand-theft-horizon` folder with the one from the latest release. Your settings and vehicle mileage are stored separately. Leave the `.pengvin` folder in place to keep them.
+
+---
+
+<p align="center">
+  <b>Enjoy the ride!</b>
+</p>
+
+<p align="center">
+  <a href="#grand-theft-horizon">Back to top ↑</a>
+</p>
