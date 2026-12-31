@@ -204,7 +204,7 @@ The Share button shortcut can also be disabled in the settings if it conflicts w
 
 - GTA VI in single-player mode
 - PengVIn Launcher on Linux x86-64
-- Controller or keyboard
+- Controller recommended
 
 ### How to install
 
