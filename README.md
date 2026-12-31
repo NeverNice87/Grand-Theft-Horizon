@@ -41,7 +41,7 @@ Grand Theft Horizon brings a racing game feel to GTA VI with a fully adjustable 
 Take control of how the camera follows your vehicle. Whether you're cruising through the city, drifting around corners or racing at high speeds, adjust the camera to match your driving style.
 
 <p align="center">
-  <img src="assets/GTH-Chase-Cam-Donut-640.gif" width="640">
+  <img src="assets/GTH-Chase-Cam-Quad-Smooth-704.gif" width="704">
 </p>
 
 <p align="center">
@@ -108,13 +108,17 @@ Both HUD styles can be scaled from 60% to 180% of their default size to suit you
 
 A racing instrument featuring two large dials, speed, current gear and real-time throttle, brake and steering inputs.
 
-<!-- Racing HUD screenshot -->
+<p align="center">
+  <img src="assets/Racing.png" width="640">
+</p>
 
 ### Classic HUD
 
 A compact instrument layout positioned next to the minimap.
 
-<!-- Classic HUD screenshot -->
+<p align="center">
+  <img src="assets/Classic.png" width="300">
+</p>
 
 ---
 
