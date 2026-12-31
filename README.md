@@ -26,6 +26,7 @@
   <a href="#hud-styles">HUDs</a> ·
   <a href="#persistent-odometer">Odometer</a> ·
   <a href="#in-game-settings">Settings</a>
+  <a href="#custom-controller-layout">Controls</a> ·
 </p>
 
 ---
@@ -141,3 +142,43 @@ Customize your driving experience directly through the in-game Grand Theft Horiz
 All changes take effect immediately without restarting the game.
 
 ---
+
+## Custom Controller Layout
+
+Grand Theft Horizon includes an optional custom Xbox controller layout that rearranges existing driving controls and adds direct access to additional vehicle functions.
+
+Choose between the Vanilla and Custom layout in the settings.
+
+### Default Custom Layout
+
+| Button | Function |
+| :--- | :--- |
+| LB (Tap) | Left turn signal |
+| RB (Tap) | Right turn signal |
+| D-Pad Left | Headlights on / off |
+| D-Pad Right | Low / high beam |
+| X (Tap) | Shift down |
+| B (Tap) | Shift up |
+| Xbox Button | Engine start / stop |
+| View (Hold) | Open / close trunk |
+| Share (Tap) | Switch transmission mode |
+| Share (Hold) | Switch HUD style |
+
+### Control Customization
+
+Selected button assignments and button hold duration can be adjusted in the settings. For example, turn signals can be reassigned to the D-pad or X / B instead of LB / RB.
+
+### Vanilla Layout & Control Compatibility
+
+The Custom layout changes some of the original GTA VI button assignments. Existing game functions remain accessible wherever possible through alternative button assignments or by holding instead of tapping a button.
+
+As a result, certain actions, such as shooting while driving, may feel different or be less convenient than with the original controls.
+
+If you prefer the original GTA VI controls, simply switch back to the Vanilla layout.
+
+The following controls remain available in both layouts:
+
+- **X / B:** Shift down / up when manual transmission is enabled.
+- **Share (Tap):** Switch between manual and automatic transmission.
+
+The Share button shortcut can also be disabled in the settings if it conflicts with other system functions.
