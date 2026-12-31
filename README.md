@@ -91,6 +91,14 @@ Lower settings provide finer control, while level 10 retains the original GTA VI
 
 Progressive steering can also be enabled for motorcycles.
 
+<p align="center">
+  <img src="assets/GTH-Steering-Response.png" width="704">
+</p>
+
+<p align="center">
+  <i>Steering response comparison across different progression levels.</i>
+</p>
+
 ### Manual Transmission
 
 Let the game shift automatically or take full control of your gears.
