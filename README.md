@@ -52,7 +52,7 @@ Take control of how the camera follows your vehicle. Whether you're cruising thr
 | :---: | :--- |
 | **10** | Original GTA VI camera |
 | **6** | Moderate camera swing |
-| **3** | Tight camera swing |
+| **3** | Tight camera swing (recommended)|
 | **0** | Fully locked behind the vehicle |
 
 **Auto Return** controls how quickly the camera settles behind your vehicle. Disable it to manually adjust the return speed.
@@ -106,15 +106,13 @@ Both HUD styles can be scaled from 60% to 180% of their default size to suit you
 
 ### Racing HUD
 
-A racing instrument featuring two large dials, speed, current gear and real-time throttle, brake and steering inputs.
-
 <p align="center">
   <img src="assets/Racing.png" width="640">
 </p>
 
 ### Classic HUD
 
-A compact instrument layout positioned next to the minimap.
+A compact layout positioned next to the minimap.
 
 <p align="center">
   <img src="assets/Classic.png" width="300">
