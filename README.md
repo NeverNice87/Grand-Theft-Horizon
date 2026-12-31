@@ -13,6 +13,9 @@
   <a href="https://github.com/NeverNice87/Grand-Theft-Horizon/releases/latest">
     <img src="https://img.shields.io/badge/Download-Latest%20Release-2EA44F?style=for-the-badge&logo=github&logoColor=white" alt="Download latest release">
   </a>
+  <a href="https://github.com/NeverNice87/Grand-Theft-Horizon/tree/main/source">
+    <img src="https://img.shields.io/badge/View-Source%20Code-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View source code">
+  </a>
 </p>
 
 > [!IMPORTANT]

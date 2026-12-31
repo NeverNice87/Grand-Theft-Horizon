@@ -1,0 +1,30 @@
+[package]
+name = "grand-theft-horizon"
+version = "1.0.0"
+license = "GPL-3.0-or-later"
+edition = "2024"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pengvin-mod = { path = "vendor/pengvin-mod" }
+
+[workspace]
+members = ["vendor/pengvin-mod"]
+default-members = ["."]
+resolver = "3"
+[workspace.package]
+version = "0.3.2"
+edition = "2024"
+publish = false
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+
+[lints]
+workspace = true

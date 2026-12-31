@@ -1,0 +1,11 @@
+name = "Grand Theft Horizon"
+version = "1.0.0"
+author = "Handling, Chase Cam & HUD"
+description = """Keep the road in sight as the rear of your car slides out. Grand Theft Horizon brings a racing feel to GTA VI with an adjustable chase camera, finer steering control and a choice of manual or automatic shifting.
+
+Try Forward swing 3 and Auto return for a close follow. Choose Classic or Racing HUD and track mileage for each car by model and license plate. Adjust settings in PengVIn or on your in-game phone.
+
+Single player only. Disable other gearbox and handling mods."""
+library = "libgrand_theft_horizon.so"
+abi = "1.8"
+enabled = false
