@@ -10,7 +10,7 @@
 </p>
 
 > [!IMPORTANT]
-> Grand Theft Horizon currently supports the Penguin Launcher only.
+> Grand Theft Horizon currently supports the PengVIn Launcher only.
 > Other launchers are not supported at this time.
 
 <p align="center">
