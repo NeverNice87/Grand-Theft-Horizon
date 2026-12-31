@@ -6,8 +6,12 @@
 </p>
 
 <p align="center">
-  Adjustable Chase Camera · Progressive Steering · Manual Transmission · Custom HUDs
+  Adjustable Chase Camera · Progressive Steering · Manual Transmission · Custom HUDs · Odometer
 </p>
+
+> [!IMPORTANT]
+> Grand Theft Horizon currently supports the Penguin Launcher only.
+> Other launchers are not supported at this time.
 
 <p align="center">
   <img src="assets/GTH-Chase-Cam-Slide-28-41-Web.gif" width="640">
@@ -25,7 +29,7 @@
   <a href="#steering-and-transmission">Steering & Transmission</a> ·
   <a href="#hud-styles">HUDs</a> ·
   <a href="#persistent-odometer">Odometer</a> ·
-  <a href="#in-game-settings">Settings</a>
+  <a href="#in-game-settings">Settings</a> ·
   <a href="#custom-controller-layout">Controls</a> ·
 </p>
 
@@ -99,6 +103,7 @@ Switch between automatic and manual transmission at any time while driving.
 ## HUD Styles
 
 Choose between two distinct instrument layouts.
+Both HUD styles can be scaled from 60% to 180% of their default size to suit your personal preference.
 
 ### Racing HUD
 
