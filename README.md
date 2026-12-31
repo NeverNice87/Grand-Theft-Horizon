@@ -10,8 +10,7 @@
 </p>
 
 > [!IMPORTANT]
-> Grand Theft Horizon currently supports the PengVIn Launcher only.
-> Other launchers are not supported at this time.
+> Grand Theft Horizon currently only supports the PengVIn Launcher.
 
 <p align="center">
   <img src="assets/GTH-Chase-Cam-Slide-28-41-Web.gif" width="640">
@@ -30,7 +29,7 @@
   <a href="#hud-styles">HUDs</a> ·
   <a href="#persistent-odometer">Odometer</a> ·
   <a href="#in-game-settings">Settings</a> ·
-  <a href="#custom-controller-layout">Controls</a> ·
+  <a href="#custom-controller-layout">Controls</a>
 </p>
 
 ---
