@@ -154,7 +154,13 @@ impl BoxState {
         }
     }
     fn allowed(self) -> bool {
-        self.valid() && !self.cvt && self.high > self.first && self.high > self.low
+        if !self.valid() || self.cvt || self.high <= self.low {
+            return false;
+        }
+        // A genuine single-speed can still select R and 1. Do not treat
+        // a multi-speed box temporarily capped at first as a single-speed.
+        self.high > self.first
+            || (self.count == self.first + 1 && self.high == self.first && self.can_reverse())
     }
     fn request(
         self,
@@ -720,6 +726,18 @@ mod tests {
         assert_eq!(bike.display(), 1);
         assert_eq!(bike.request(None, -1, None, &[]), (0, false));
         assert_eq!(bike.request(None, 1, None, &[]), (1, false));
+    }
+    #[test]
+    fn single_speed_only_selects_first_and_reverse() {
+        let single = BoxState { count: 2, high: 1, engaged: 1, ..EIGHT };
+        assert!(single.allowed());
+        assert_eq!(single.request(None, 1, None, &[]), (1, false));
+        assert_eq!(single.limits(2, Position::Forward), [1, 1]);
+        assert_eq!(single.limits(1, Position::Reverse), [0, 0]);
+        assert!(!BoxState { cvt: true, ..single }.allowed());
+        assert!(!BoxState { low: 1, ..single }.allowed());
+        assert!(!BoxState { count: 4, ..single }.allowed());
+        assert!(!BoxState { reverse: -1, ..single }.allowed());
     }
     #[test]
     fn lockouts() {

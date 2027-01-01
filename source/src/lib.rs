@@ -1,4 +1,4 @@
-//! Grand Theft Horizon 1.0.0, single-player PengVIn 1.8, build 1.0.2.3.
+//! Grand Theft Horizon 1.0.1, single-player PengVIn 1.8, build 1.0.2.3.
 mod bindings;
 mod camera;
 mod context;
@@ -481,7 +481,7 @@ impl NativeMod for GrandTheftHorizon {
             );
         }
         h.log(if ok{LogLevel::Info}else{LogLevel::Warn},if ok{
-            "Grand Theft Horizon 1.0.0 ready. Transmission controls registered."
+            concat!("Grand Theft Horizon ", env!("CARGO_PKG_VERSION"), " ready. Transmission controls registered.")
         }else{"Grand Theft Horizon: Transmission controls unavailable. Only lights, turn signals and speed are available."});
         Ok(())
     }
@@ -662,9 +662,8 @@ impl NativeMod for GrandTheftHorizon {
         }
         let target = self.gear.identify(car.id);
         let reading = self.gear.prepare(target, now, speed);
-        let short_box = !car.motorcycle && reading.is_some_and(|g| (1..=3).contains(&g.top));
-        let shift_ok = reading.is_some_and(|g| g.can_shift) && !short_box;
-        let toggle = (f6 || mode) && !car.phone_menu && !short_box;
+        let shift_ok = reading.is_some_and(|g| g.can_shift);
+        let toggle = (f6 || mode) && !car.phone_menu;
         if toggle {
             let on = !cfg.get_bool(o.manual);
             if !cfg.set_bool(o.manual, on) {
@@ -677,9 +676,6 @@ impl NativeMod for GrandTheftHorizon {
         let mut options = o.settings(h, custom);
         if custom {
             options.layout = layout;
-        }
-        if short_box {
-            options.prefer = false;
         }
         let keyboard = using_keys(h);
         let interaction = car.interaction(speed);
@@ -959,8 +955,10 @@ impl NativeMod for GrandTheftHorizon {
         };
         let show = cfg.get_bool(o.hud);
         let mut gauges = read;
+        // Cosmetic only. Never infer the transmission mode from the gear count.
+        let skip_start_flare = !car.motorcycle && (1..=2).contains(&read.top);
         d.ignition
-            .apply(now, car.engine_running(), short_box, &mut gauges);
+            .apply(now, car.engine_running(), skip_start_flare, &mut gauges);
         let switches = if hazard_arrows.is_none() && (show || options.indicators) {
             car.signal_sides()
         } else {
@@ -993,7 +991,7 @@ impl NativeMod for GrandTheftHorizon {
         }
         d.hud.read = gauges;
         d.hud.vehicle = car.id;
-        // Automatic-only vehicles already override the preference above.
+        // Show the saved mode even while the game temporarily controls the gearbox.
         d.hud.manual = options.prefer;
         d.hud.speed_mps = speed;
         d.hud.mph = cfg.get_bool(o.mph);

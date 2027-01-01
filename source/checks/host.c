@@ -1114,11 +1114,16 @@ static void menu_test(void){
         put(0xc4,1);put(0xd4,n+1);put(0xd8,n);put(0xdc,0);
         pad(0,0);tick();tick();
         badge=0;mod.overlay(mod.user,&hud);
-        if(n<=3){
-            update(n,0);assert(badge==13);
-            assert(pad(PENGVIN_PAD_B,0)==PENGVIN_PAD_B);pad(0,0);
-            toggle(token,1);tick();update(n,0);
-        }else{update(1,1);assert(badge==12);}
+        // A short gearbox must never override the chosen mode.
+        update(1,1);assert(badge==12);
+        shift_tap(PENGVIN_PAD_X);update(0,0);
+        shift_tap(PENGVIN_PAD_B);update(1,1);
+        for(int g=2;g<=n;g++){shift_tap(PENGVIN_PAD_B);update(g,g);}
+        shift_tap(PENGVIN_PAD_B);update(n,n);
+        toggle(token,1);tick();update(n,0);
+        badge=0;mod.overlay(mod.user,&hud);
+        assert(!flags[manual_id] && badge==13);
+        toggle(token,1);tick();update(1,1);
         assert(flags[manual_id]);
     }
     passenger=true;tick();passenger=false;put(0xd4,9);put(0xd8,8);tick();
@@ -1423,7 +1428,7 @@ static int compare_test(void){
     }
     assert(messages==7);
     mod.shutdown(mod.user);
-    assert(!access("donut-1.0.0-camera.csv",R_OK));
+    assert(!access("donut-1.0.1-camera.csv",R_OK));
     puts("PASS: Ctrl+F8, guarded starts, countdown, clock wrap, identical pad curves, zero vanilla writes, Horizon writes, abort/retry on both legs, no settings changes.");
     return 0;
 }

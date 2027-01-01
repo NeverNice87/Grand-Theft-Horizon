@@ -1,4 +1,4 @@
-# Grand Theft Horizon 1.0.0
+# Grand Theft Horizon 1.0.1
 
 Grand Theft Horizon brings a racing feel to GTA VI. Fine-tune steering for fast cars, adjust how closely the chase camera follows through turns and choose between manual and automatic shifting. Track speed, revs and mileage with the Classic or Racing HUD.
 
@@ -27,7 +27,7 @@ The same game-time profile supplies the final steering and throttle values in bo
 
 Files are local to `mods/.pengvin/data/grand-theft-horizon/`. Both runs share an `airport-<pair>` prefix. Each has a `-drive.csv` with game time, speed, the last command sent to the controller filter and a separate gameplay camera reading. The corresponding `-camera.csv` carries the native and output angles from the same camera update, car heading, aiming offset, pitch, roll, spin state and write flag. The latest script frame gives context to the camera measurements. Script samples and camera updates can occur at different times. Negative run times cover the countdown. Incomplete runs have `complete=0` or empty files. The source archive includes `python3 tools/compare-camera.py` for the latest complete pair.
 
-Outside the comparison, one short automatic recording of a sustained turn is saved as `donut-1.0.0-*.csv`. It only observes, including when the stabilization stays inactive. The recorder keeps a short lead-in and up to nine seconds after detection. It stops after the first recording. No recording contains plate numbers, world coordinates, keyboard codes or physical button presses.
+Outside the comparison, one short automatic recording of a sustained turn is saved as `donut-1.0.1-*.csv`. It only observes, including when the stabilization stays inactive. The recorder keeps a short lead-in and up to nine seconds after detection. It stops after the first recording. No recording contains plate numbers, world coordinates, keyboard codes or physical button presses.
 
 ## Options
 
@@ -129,7 +129,7 @@ In Custom, engine, transmission mode, HUD and trunk use a separate group of four
 
 ## Driving and interactions
 
-- **Automatic mode.** GTA controls the pedals and gear selection. With the default Custom layout, tap X to draw or holster your weapon. B keeps its normal function. Vanilla restores the original X binding in Auto. Cars with one to three forward gears always use automatic, regardless of fuel type. Share and F6 leave your saved choice intact in these cars. Motorcycles retain their reverse assist. Unsupported transmissions stay automatic. The mod releases driving controls when you leave the driver's seat.
+- **Automatic mode.** GTA controls the pedals and gear selection. With the default Custom layout, tap X to draw or holster your weapon. B keeps its normal function. Vanilla restores the original X binding in Auto. Your selected transmission mode stays the same when you change vehicles, including electric cars. On a supported single-speed gearbox, Manual lets you select first and reverse. Upshifting in the highest gear keeps that gear engaged. Motorcycles retain their reverse assist. GTA retains control of unsupported or locked transmissions without changing your saved mode. The mod releases driving controls when you leave the driver's seat.
 - **Keyboard** — Press **F6** to switch modes. In Manual, use **comma (,)** to shift down and **period (.)** to shift up. At rest in first gear, press comma to select reverse. Use **W** to drive in the selected direction and **S** to brake. To change all three keys, open **Settings → PengVIn → Mods → Grand Theft Horizon → Hotkeys** in the game. Choose unused keys to avoid triggering game actions.
 - **Gear selection.** X downshifts one gear at a time while moving. At rest it selects first directly from a higher gear. There is no neutral step between first and reverse. In a car, you can shift from first to reverse at up to 7 km/h (4.3 mph). Stop before selecting virtual reverse on a motorcycle. **SHIFT BLOCKED** warns that a shift was refused, for example because the engine would overrev or a required reading is missing.
 - **Starting in reverse.** At a stop, tap X in first to select R even if the engine is off. Hold RT to start the engine. Keep holding RT to back up once the engine runs. GTA decides whether the engine can start.
@@ -206,7 +206,7 @@ At 3840 × 2160 and default scale, the gear circle is 152 pixels across. The rev
 
 The Racing tachometer's red zone begins at about 90% of the engine's limiter, and the dial ends just above it.
 
-When a combustion engine starts, the tachometer briefly flares above idle and settles again. This is a display effect only. Cars with one to three forward gears, treated as electric, do not flare.
+When a combustion engine starts, the tachometer briefly flares above idle and settles again. This is a display effect only. Cars with one or two forward gears skip this effect regardless of fuel type.
 
 The arrows follow the vehicle's signals. If GTA reports only the on/off state, the HUD uses game time to animate the arrows. The fallback arrows and hazard lights stay on for 400 ms and off for 400 ms. The mod synchronizes both hazard lamps and both arrows, even if you hide the HUD. GTA's original sound can have a different rhythm.
 

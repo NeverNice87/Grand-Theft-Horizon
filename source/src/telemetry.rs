@@ -1,4 +1,4 @@
-//! Measurements for 1.0.0. The camera callback only copies numeric data into
+//! Measurements for 1.0.1. The camera callback only copies numeric data into
 //! an already allocated buffer. File creation and CSV formatting run on the
 //! script thread after we have relinquished control.
 use crate::{game::Handle, lock};
@@ -12,7 +12,7 @@ use std::sync::{
     atomic::{AtomicBool, Ordering::*},
 };
 
-const PASSIVE: &str = "donut-1.0.0";
+const PASSIVE: &str = concat!("donut-", env!("CARGO_PKG_VERSION"));
 const PRE_MS: u64 = 1600;
 const TAIL_MS: u64 = 9000;
 const MAX_FRAMES: usize = 12000;

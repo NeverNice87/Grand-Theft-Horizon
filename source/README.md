@@ -1,4 +1,4 @@
-# Grand Theft Horizon 1.0
+# Grand Theft Horizon 1.0.1
 
 [Latest release](https://github.com/NeverNice87/Grand-Theft-Horizon/releases/latest) · [GitHub](https://github.com/NeverNice87/Grand-Theft-Horizon)
 
